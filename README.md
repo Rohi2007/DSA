@@ -1,5 +1,5 @@
 <!-- cf-sync -->
-# Competitive Programming Solutions
+# DSA 
 
 Synced automatically by SolveBase.
 
